@@ -43,6 +43,16 @@ const viewAllLogWorks = async () => {
           </template>
         </Card>
       </div>
+      <div class="sm:col-6 lg:col-3">
+        <Card>
+          <template #title> English Vocabulary</template>
+          <template #footer>
+            <router-link to="/vocabulary">
+              <Button label="Learn vocabulary" icon="pi pi-book" class="w-full" />
+            </router-link>
+          </template>
+        </Card>
+      </div>
     </div>
   </div>
 
