@@ -20,6 +20,11 @@ const items = ref([
     route: '/quiz'
   },
   {
+    label: 'Vocabulary',
+    icon: 'pi pi-book',
+    route: '/vocabulary'
+  },
+  {
     label: 'Base64',
     items: [
       { label: 'Encode', route: '/base64/encode' },
